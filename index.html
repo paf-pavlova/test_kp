@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Настройка Яндекс.Директ и веб-аналитики под ключ — коммерческое предложение</title>
-  <meta name="description" content="Настройка Яндекс.Директ, Метрики и сквозной аналитики под ключ. Прозрачные тарифы, понятные отчёты, снижение CPL. Коммерческое предложение с ценами и составом услуг." />
-  <meta name="keywords" content="настройка Яндекс.Директ, веб-аналитика, Яндекс Метрика, сквозная аналитика, контекстная реклама, тарифы, CPL, коммерческое предложение" />
+  <meta name="description" content="Настройка Яндекс.Директ, Метрики и сквозной аналитики под ключ. Прозрачные тарифы, понятные отчёты, снижение CPL. Примеры рекламы на поиске и в РСЯ." />
+  <meta name="keywords" content="настройка Яндекс.Директ, веб-аналитика, Яндекс Метрика, сквозная аналитика, контекстная реклама, тарифы, CPL, коммерческое предложение, примеры РСЯ, примеры поиска" />
   <meta name="author" content="Ваше имя / студия" />
   <link rel="canonical" href="https://{{САЙТ}}/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Настройка Яндекс.Директ и веб-аналитики под ключ" />
-  <meta property="og:description" content="Коммерческое предложение: тарифы, состав услуг, прозрачная аналитика и рост заявок." />
+  <meta property="og:description" content="Коммерческое предложение: тарифы, состав услуг, примеры рекламы и прозрачная аналитика." />
   <meta property="og:url" content="https://{{САЙТ}}/" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:image" content="https://{{САЙТ}}/og-cover.jpg" />
@@ -20,9 +20,8 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Настройка Яндекс.Директ и веб-аналитики" />
-  <meta name="twitter:description" content="Тарифы, состав услуг, прозрачная аналитика." />
+  <meta name="twitter:description" content="Тарифы, состав услуг, примеры рекламы и прозрачная аналитика." />
 
-  <!-- Favicon (замените на свой) -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230f4d3f'/><text x='50' y='68' font-size='56' font-family='Arial' fill='%23e9dcc4' text-anchor='middle'>A</text></svg>" />
 
   <style>
@@ -30,18 +29,17 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     :root {
-      /* Палитра: глубокий изумруд + тёплый песок + крем */
-      --bg:            #f6f3ec;   /* тёплый крем */
+      --bg:            #f6f3ec;
       --surface:       #ffffff;
-      --surface-alt:   #efe9dc;   /* песочный акцент */
-      --ink:           #16241f;   /* почти чёрный с зелёным */
+      --surface-alt:   #efe9dc;
+      --ink:           #16241f;
       --ink-soft:      #41514a;
       --muted:         #7d8a83;
       --line:          #e5ddcd;
-      --brand:         #0f4d3f;   /* глубокий изумруд */
-      --brand-2:       #1c6b57;   /* изумруд светлее */
-      --brand-soft:    #dcebe4;   /* очень светлый изумруд */
-      --sand:          #c8a96a;   /* тёплый песок/золото */
+      --brand:         #0f4d3f;
+      --brand-2:       #1c6b57;
+      --brand-soft:    #dcebe4;
+      --sand:          #c8a96a;
       --sand-soft:     #efe2c4;
       --success:       #2f8f63;
       --radius-sm: 12px;
@@ -97,36 +95,21 @@
       backdrop-filter: saturate(180%) blur(12px);
       border-bottom: 1px solid var(--line);
     }
-    .nav {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 16px 0;
-    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
     .logo { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:-0.01em; color: var(--brand); text-decoration:none; }
     .logo-mark { width:34px; height:34px; border-radius:10px; background: var(--brand); color: var(--sand); display:grid; place-items:center; font-weight:800; }
     .nav-links { display:flex; gap:26px; }
     .nav-links a { color: var(--ink-soft); text-decoration:none; font-size:0.92rem; font-weight:500; }
     .nav-links a:hover { color: var(--brand); }
-    .nav-cta { display:inline-flex; }
-    @media (max-width: 780px) {
-      .nav-links { display:none; }
-    }
+    @media (max-width: 860px) { .nav-links { display:none; } }
 
     /* ============ HERO ============ */
     .hero { padding: 96px 0 72px; }
-    .hero-grid {
-      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center;
-    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
     .hero h1 { margin-bottom: 22px; }
     .hero .lead { margin-bottom: 34px; max-width: 540px; }
     .hero-actions { display:flex; gap:14px; flex-wrap:wrap; }
-    .hero-visual { position: relative; }
-    .hero-panel {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      padding: 28px;
-      box-shadow: var(--shadow-md);
-    }
+    .hero-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-md); }
     .metric-row { display:flex; justify-content:space-between; align-items:baseline; padding: 12px 0; border-bottom: 1px dashed var(--line); }
     .metric-row:last-child { border-bottom: none; }
     .metric-label { font-size: 0.85rem; color: var(--muted); }
@@ -135,30 +118,17 @@
     .spark { display:flex; align-items:flex-end; gap:5px; height:46px; margin-top: 16px; }
     .spark span { width: 16px; border-radius: 5px; background: var(--brand-soft); }
     .spark span.on { background: var(--brand); }
-
-    .hero-badge {
-      display:inline-flex; align-items:center; gap:8px;
-      padding: 8px 16px; border-radius:100px;
-      background: var(--brand-soft); color: var(--brand);
-      font-size: 0.82rem; font-weight: 600; margin-bottom: 22px;
-    }
+    .hero-badge { display:inline-flex; align-items:center; gap:8px; padding: 8px 16px; border-radius:100px; background: var(--brand-soft); color: var(--brand); font-size: 0.82rem; font-weight: 600; margin-bottom: 22px; }
     .hero-badge::before { content:""; width:8px; height:8px; border-radius:50%; background: var(--brand); }
-
-    @media (max-width: 900px) {
-      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-    }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } }
 
     /* ============ SECTION HEADER ============ */
-    .section-head { text-align:center; max-width: 620px; margin: 0 auto 56px; }
+    .section-head { text-align:center; max-width: 640px; margin: 0 auto 56px; }
     .section-head p { margin-top: 14px; font-size: 1.02rem; }
 
     /* ============ SERVICES ============ */
     .services-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
-    .service {
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: var(--radius-lg); padding: 30px;
-      transition: all .25s ease;
-    }
+    .service { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 30px; transition: all .25s ease; }
     .service:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--brand-soft); }
     .service-num { font-size: 0.78rem; font-weight: 700; letter-spacing:0.12em; color: var(--sand); margin-bottom: 14px; }
     .service h3 { margin-bottom: 10px; }
@@ -166,13 +136,72 @@
     .tag-list { display:flex; flex-wrap:wrap; gap:8px; }
     .tag { font-size:0.74rem; font-weight:600; padding: 5px 12px; border-radius:100px; background: var(--brand-soft); color: var(--brand); }
 
-    /* ============ PRICING ============ */
-    .pricing { background: var(--surface-alt); }
-    .pricing .section-head p { color: var(--ink-soft); }
-    .pricing-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 24px; align-items: stretch;
+    /* ============ EXAMPLES (PORTFOLIO) ============ */
+    .examples { background: var(--surface-alt); }
+    .examples-tabs { display:flex; gap:10px; justify-content:center; margin-bottom: 40px; flex-wrap:wrap; }
+    .examples-tabs span {
+      display:inline-flex; align-items:center; gap:8px;
+      padding: 10px 22px; border-radius:100px;
+      background: var(--surface); border:1px solid var(--line);
+      font-size: 0.88rem; font-weight:600; color: var(--ink-soft);
     }
+    .examples-tabs span.active { background: var(--brand); color:#fff; border-color: var(--brand); }
+    .examples-tabs span::before { content:""; width:8px; height:8px; border-radius:50%; background: var(--sand); }
+    .examples-tabs span.active::before { background: var(--sand); }
+
+    .examples-group { margin-bottom: 48px; }
+    .examples-group:last-child { margin-bottom: 0; }
+    .group-title {
+      display:flex; align-items:center; gap:12px; margin-bottom: 22px;
+      font-size: 0.82rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color: var(--brand);
+    }
+    .group-title::after { content:""; flex:1; height:1px; background: var(--line); }
+
+    .examples-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+
+    /* --- Плейсхолдер под скриншот --- */
+    .shot {
+      position: relative;
+      background: var(--surface);
+      border: 2px dashed var(--line);
+      border-radius: var(--radius-md);
+      aspect-ratio: 4 / 3;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 24px;
+      transition: border-color .2s ease, background .2s ease;
+      overflow: hidden;
+    }
+    .shot:hover { border-color: var(--brand); background: var(--brand-soft); }
+    .shot-inner {
+      display: grid; gap: 8px; place-items: center; color: var(--muted);
+    }
+    .shot-icon {
+      width: 46px; height: 46px; border-radius: 14px;
+      background: var(--brand-soft); color: var(--brand);
+      display: grid; place-items: center; font-size: 1.3rem; font-weight: 800;
+    }
+    .shot-title { font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+    .shot-hint { font-size: 0.78rem; color: var(--muted); max-width: 220px; line-height: 1.4; }
+
+    /* Если картинка вставлена — стилизуем её */
+    .shot img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%; object-fit: cover;
+      border-radius: calc(var(--radius-md) - 2px);
+    }
+    .shot.has-image { border-style: solid; border-color: var(--line); background: var(--surface); padding: 0; }
+    .shot.has-image .shot-inner { display: none; }
+
+    .shot-caption {
+      margin-top: 12px; font-size: 0.85rem; color: var(--ink-soft);
+    }
+    .shot-caption strong { color: var(--ink); }
+
+    /* ============ PRICING ============ */
+    .pricing { background: var(--bg); }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; align-items: stretch; }
     .plan {
       background: var(--surface); border: 1px solid var(--line);
       border-radius: var(--radius-xl); padding: 34px 30px;
@@ -182,8 +211,7 @@
     .plan:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
     .plan.featured { border: 2px solid var(--brand); box-shadow: var(--shadow-md); }
     .plan.featured::before {
-      content: "Хит";
-      position: absolute; top: -14px; right: 24px;
+      content: "Хит"; position: absolute; top: -14px; right: 24px;
       background: var(--sand); color: #2a2417;
       font-size: 0.74rem; font-weight: 700; letter-spacing:0.08em;
       padding: 6px 14px; border-radius: 100px;
@@ -194,24 +222,18 @@
     .plan-price small { font-size: 0.9rem; font-weight: 500; color: var(--muted); margin-left: 6px; }
     .plan-period { font-size: 0.85rem; color: var(--muted); margin-bottom: 24px; }
     .plan-features { list-style: none; margin-bottom: 28px; flex: 1; }
-    .plan-features li {
-      display:flex; gap:10px; align-items:flex-start;
-      padding: 8px 0; font-size: 0.93rem; color: var(--ink-soft);
-    }
+    .plan-features li { display:flex; gap:10px; align-items:flex-start; padding: 8px 0; font-size: 0.93rem; color: var(--ink-soft); }
     .plan-features li::before {
       content: "✓"; flex: 0 0 20px; height: 20px;
       display:grid; place-items:center;
       color: var(--brand); background: var(--brand-soft);
-      border-radius: 50%; font-size: 0.72rem; font-weight: 700;
-      margin-top: 2px;
+      border-radius: 50%; font-size: 0.72rem; font-weight: 700; margin-top: 2px;
     }
     .plan .btn { width: 100%; }
-    .pricing-note {
-      margin-top: 32px; text-align: center; font-size: 0.88rem; color: var(--muted);
-    }
+    .pricing-note { margin-top: 32px; text-align: center; font-size: 0.88rem; color: var(--muted); }
     .pricing-note a { color: var(--brand); font-weight:600; text-decoration:none; }
 
-    /* ============ ANALYTICS BLOCK ============ */
+    /* ============ ANALYTICS ============ */
     .analytics-card {
       background: var(--surface); border: 1px solid var(--line);
       border-radius: var(--radius-xl); padding: 48px;
@@ -220,10 +242,7 @@
     }
     .analytics-card .text h2 { margin-bottom: 16px; }
     .analytics-card .text p { margin-bottom: 24px; }
-    .dash {
-      background: var(--bg); border: 1px solid var(--line);
-      border-radius: var(--radius-md); padding: 24px;
-    }
+    .dash { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 24px; }
     .dash-row { display:flex; justify-content:space-between; align-items:center; padding: 10px 0; border-bottom: 1px solid var(--line); }
     .dash-row:last-child { border-bottom: none; }
     .dash-label { font-size: 0.88rem; color: var(--ink-soft); }
@@ -231,22 +250,12 @@
     .dash-value.green { color: var(--success); }
     .progress { width: 100%; height: 8px; background: var(--brand-soft); border-radius: 100px; overflow: hidden; margin-top: 6px; }
     .progress > i { display:block; height: 100%; background: var(--brand); border-radius: 100px; }
-
-    @media (max-width: 860px) {
-      .analytics-card { grid-template-columns: 1fr; padding: 32px; gap: 28px; }
-    }
+    @media (max-width: 860px) { .analytics-card { grid-template-columns: 1fr; padding: 32px; gap: 28px; } }
 
     /* ============ PROCESS ============ */
     .steps { display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px; }
-    .step {
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: var(--radius-md); padding: 28px;
-    }
-    .step-num {
-      width: 38px; height: 38px; border-radius: 12px;
-      background: var(--brand); color: var(--sand);
-      display:grid; place-items:center; font-weight: 700; margin-bottom: 16px;
-    }
+    .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 28px; }
+    .step-num { width: 38px; height: 38px; border-radius: 12px; background: var(--brand); color: var(--sand); display:grid; place-items:center; font-weight: 700; margin-bottom: 16px; }
     .step h3 { font-size: 1rem; margin-bottom: 8px; }
     .step p { font-size: 0.9rem; color: var(--muted); }
 
@@ -272,16 +281,8 @@
       transition: background .2s ease, transform .2s ease;
     }
     .contact-list a:hover { background: rgba(255,255,255,0.16); transform: translateY(-1px); }
-    .contact-list .ico {
-      width: 34px; height: 34px; border-radius: 10px;
-      background: var(--sand); color: #2a2417;
-      display:grid; place-items:center; font-weight: 800; flex: 0 0 34px;
-    }
-    .contact-card .btn-sand { align-self: flex-start; }
-
-    @media (max-width: 860px) {
-      .contact-card { grid-template-columns: 1fr; padding: 40px 28px; }
-    }
+    .contact-list .ico { width: 34px; height: 34px; border-radius: 10px; background: var(--sand); color: #2a2417; display:grid; place-items:center; font-weight: 800; flex: 0 0 34px; }
+    @media (max-width: 860px) { .contact-card { grid-template-columns: 1fr; padding: 40px 28px; } }
 
     /* ============ FOOTER ============ */
     .site-footer { padding: 40px 0; border-top: 1px solid var(--line); background: var(--bg); }
@@ -298,11 +299,10 @@
       .contact-card { padding: 32px 22px; }
       .plan { padding: 28px 24px; }
       .analytics-card { padding: 26px; }
+      .examples-tabs span { padding: 8px 16px; font-size: 0.82rem; }
     }
 
-    /* ============ A11Y / UTILS ============ */
     :focus-visible { outline: 2px solid var(--brand-2); outline-offset: 3px; border-radius: 6px; }
-    .visually-hidden { position:absolute!important; width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0; }
   </style>
 </head>
 <body>
@@ -316,11 +316,12 @@
       </a>
       <nav class="nav-links" aria-label="Основная навигация">
         <a href="#services">Услуги</a>
+        <a href="#examples">Примеры</a>
         <a href="#pricing">Тарифы</a>
         <a href="#process">Процесс</a>
         <a href="#contacts">Контакты</a>
       </nav>
-      <a href="#contacts" class="btn btn-primary nav-cta">Связаться</a>
+      <a href="#contacts" class="btn btn-primary">Связаться</a>
     </div>
   </header>
 
@@ -337,7 +338,7 @@
           </p>
           <div class="hero-actions">
             <a href="#pricing" class="btn btn-primary">Смотреть тарифы →</a>
-            <a href="#contacts" class="btn btn-secondary">Обсудить проект</a>
+            <a href="#examples" class="btn btn-secondary">Примеры работ</a>
           </div>
         </div>
 
@@ -386,7 +387,6 @@
               <span class="tag">Поиск</span><span class="tag">РСЯ</span><span class="tag">Мастер кампаний</span>
             </div>
           </article>
-
           <article class="service">
             <div class="service-num">02</div>
             <h3>Веб-аналитика</h3>
@@ -395,7 +395,6 @@
               <span class="tag">Метрика</span><span class="tag">GA4</span><span class="tag">Цели и события</span>
             </div>
           </article>
-
           <article class="service">
             <div class="service-num">03</div>
             <h3>Оптимизация и рост</h3>
@@ -404,7 +403,6 @@
               <span class="tag">Аудит</span><span class="tag">A/B-тесты</span><span class="tag">Снижение CPL</span>
             </div>
           </article>
-
           <article class="service">
             <div class="service-num">04</div>
             <h3>Отчётность и прозрачность</h3>
@@ -414,6 +412,103 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= EXAMPLES ================= -->
+    <section id="examples" class="examples">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Портфолио</span>
+          <h2>Примеры рекламных кампаний</h2>
+          <p>Реальные скриншоты из Яндекс.Директ — поиск и РСЯ. Наведите курсор, чтобы рассмотреть детали.</p>
+        </div>
+
+        <!-- Вкладки-подсказки (визуальные, без JS) -->
+        <div class="examples-tabs" aria-hidden="true">
+          <span class="active">Поиск</span>
+          <span>РСЯ</span>
+        </div>
+
+        <!-- Группа 1: Поиск -->
+        <div class="examples-group">
+          <div class="group-title">Поисковые кампании</div>
+          <div class="examples-grid">
+
+            <!-- Слот 1 -->
+            <div class="shot has-image">
+              <div class="shot-inner">
+                <div class="shot-icon">＋</div>
+                <div class="shot-title">Скриншот поиска</div>
+                <div class="shot-hint">Вставьте сюда ваш скриншот объявления на поиске Яндекс</div>
+              </div>
+            </div>
+
+            <!-- Слот 2 -->
+            <div class="shot">
+              <div class="shot-inner">
+                <div class="shot-icon">＋</div>
+                <div class="shot-title">Скриншот поиска</div>
+                <div class="shot-hint">Вставьте сюда ваш скриншот объявления на поиске Яндекс</div>
+              </div>
+            </div>
+
+            <!-- Слот 3 -->
+            <div class="shot">
+              <div class="shot-inner">
+                <div class="shot-icon">＋</div>
+                <div class="shot-title">Скриншот поиска</div>
+                <div class="shot-hint">Вставьте сюда ваш скриншот объявления на поиске Яндекс</div>
+              </div>
+            </div>
+
+          </div>
+          <p class="shot-caption" style="margin-top:16px;text-align:center;">
+            <strong>Что показано:</strong> структура объявлений, быстрые ссылки, уточнения и UTM-разметка.
+          </p>
+        </div>
+
+        <!-- Группа 2: РСЯ -->
+        <div class="examples-group">
+          <div class="group-title">Кампании в РСЯ</div>
+          <div class="examples-grid">
+
+            <!-- Слот 4 -->
+            <div class="shot">
+              <div class="shot-inner">
+                <div class="shot-icon">＋</div>
+                <div class="shot-title">Скриншот РСЯ</div>
+                <div class="shot-hint">Вставьте сюда скриншот баннера/текстово-графического объявления в РСЯ</div>
+              </div>
+            </div>
+
+            <!-- Слот 5 -->
+            <div class="shot">
+              <div class="shot-inner">
+                <div class="shot-icon">＋</div>
+                <div class="shot-title">Скриншот РСЯ</div>
+                <div class="shot-hint">Вставьте сюда скриншот баннера/текстово-графического объявления в РСЯ</div>
+              </div>
+            </div>
+
+            <!-- Слот 6 -->
+            <div class="shot">
+              <div class="shot-inner">
+                <div class="shot-icon">＋</div>
+                <div class="shot-title">Скриншот РСЯ</div>
+                <div class="shot-hint">Вставьте сюда скриншот баннера/текстово-графического объявления в РСЯ</div>
+              </div>
+            </div>
+
+          </div>
+          <p class="shot-caption" style="margin-top:16px;text-align:center;">
+            <strong>Что показано:</strong> креативы, таргетинг по интересам и ретаргетинг на посетителей сайта.
+          </p>
+        </div>
+
+        <p style="text-align:center;margin-top:44px;font-size:0.9rem;color:var(--muted);">
+          Хотите увидеть кейсы в вашей нише? <a href="#contacts" style="color:var(--brand);font-weight:600;text-decoration:none;">Напишите</a> — пришлю подборку.
+        </p>
       </div>
     </section>
 
@@ -427,7 +522,6 @@
         </div>
 
         <div class="pricing-grid">
-          <!-- Plan 1 -->
           <article class="plan">
             <div class="plan-name">Старт</div>
             <p class="plan-desc">Для малого бизнеса: одна кампания и базовая аналитика.</p>
@@ -443,7 +537,6 @@
             <a href="#contacts" class="btn btn-secondary">Выбрать тариф</a>
           </article>
 
-          <!-- Plan 2 (featured) -->
           <article class="plan featured">
             <div class="plan-name">Рост</div>
             <p class="plan-desc">Оптимальный выбор: несколько кампаний и полноценная аналитика.</p>
@@ -460,7 +553,6 @@
             <a href="#contacts" class="btn btn-primary">Выбрать тариф</a>
           </article>
 
-          <!-- Plan 3 -->
           <article class="plan">
             <div class="plan-name">Профи</div>
             <p class="plan-desc">Для растущих проектов: масштаб, автоматизация, ROMI.</p>
@@ -484,7 +576,7 @@
       </div>
     </section>
 
-    <!-- ================= ANALYTICS PREVIEW ================= -->
+    <!-- ================= ANALYTICS ================= -->
     <section style="padding-top: 0;">
       <div class="container">
         <div class="analytics-card">
@@ -495,22 +587,12 @@
             <a href="#contacts" class="btn btn-primary" style="font-size:0.92rem;padding:12px 26px;">Запросить пример отчёта</a>
           </div>
           <div class="dash" aria-label="Пример дашборда">
-            <div class="dash-row">
-              <span class="dash-label">Расход за месяц</span>
-              <span class="dash-value">128 400 ₽</span>
-            </div>
-            <div class="dash-row">
-              <span class="dash-label">Заявки</span>
-              <span class="dash-value">375</span>
-            </div>
-            <div class="dash-row">
-              <span class="dash-label">Стоимость заявки (CPL)</span>
-              <span class="dash-value green">342 ₽</span>
-            </div>
+            <div class="dash-row"><span class="dash-label">Расход за месяц</span><span class="dash-value">128 400 ₽</span></div>
+            <div class="dash-row"><span class="dash-label">Заявки</span><span class="dash-value">375</span></div>
+            <div class="dash-row"><span class="dash-label">Стоимость заявки (CPL)</span><span class="dash-value green">342 ₽</span></div>
             <div class="dash-row" style="flex-direction:column;align-items:flex-start;gap:4px;padding-top:16px;">
               <div style="display:flex;justify-content:space-between;width:100%;">
-                <span class="dash-label">Выполнение плана</span>
-                <span class="dash-value">87%</span>
+                <span class="dash-label">Выполнение плана</span><span class="dash-value">87%</span>
               </div>
               <div class="progress"><i style="width:87%"></i></div>
             </div>
@@ -527,28 +609,11 @@
           <h2>Как строится работа</h2>
           <p>Прозрачный процесс от первого созвона до первых заявок.</p>
         </div>
-
         <div class="steps">
-          <div class="step">
-            <div class="step-num">1</div>
-            <h3>Брифинг и аудит</h3>
-            <p>Обсуждаем цели, анализируем текущие кампании и сайт, определяем точки роста.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">2</div>
-            <h3>Стратегия и настройка</h3>
-            <p>Собираем семантику, продумываем структуру, настраиваем кампании и аналитику.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">3</div>
-            <h3>Запуск и оптимизация</h3>
-            <p>Запускаем рекламу, отслеживаем метрики, тестируем объявления и корректируем ставки.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">4</div>
-            <h3>Отчёт и рост</h3>
-            <p>Предоставляем прозрачные отчёты, масштабируем успешные связки, снижаем CPL.</p>
-          </div>
+          <div class="step"><div class="step-num">1</div><h3>Брифинг и аудит</h3><p>Обсуждаем цели, анализируем текущие кампании и сайт, определяем точки роста.</p></div>
+          <div class="step"><div class="step-num">2</div><h3>Стратегия и настройка</h3><p>Собираем семантику, продумываем структуру, настраиваем кампании и аналитику.</p></div>
+          <div class="step"><div class="step-num">3</div><h3>Запуск и оптимизация</h3><p>Запускаем рекламу, отслеживаем метрики, тестируем объявления и корректируем ставки.</p></div>
+          <div class="step"><div class="step-num">4</div><h3>Отчёт и рост</h3><p>Предоставляем прозрачные отчёты, масштабируем успешные связки, снижаем CPL.</p></div>
         </div>
       </div>
     </section>
@@ -565,44 +630,20 @@
           </div>
 
           <ul class="contact-list">
-            <li>
-              <a href="tel:+79149249696">
-                <span class="ico" aria-hidden="true">☎</span>
-                <span>{{ТЕЛЕФОН}}</span>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:{{EMAIL}}">
-                <span class="ico" aria-hidden="true">@</span>
-                <span>{{EMAIL}}</span>
-              </a>
-            </li>
-            <li>
-              <a href="{{TELEGRAM}}" target="_blank" rel="noopener">
-                <span class="ico" aria-hidden="true">✈</span>
-                <span>Telegram: {{TELEGRAM_HANDLE}}</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://{{САЙТ}}" target="_blank" rel="noopener">
-                <span class="ico" aria-hidden="true">↗</span>
-                <span>{{САЙТ}}</span>
-              </a>
-            </li>
+            <li><a href="tel:{{ТЕЛЕФОН_ССЫЛКА}}"><span class="ico" aria-hidden="true">☎</span><span>{{ТЕЛЕФОН}}</span></a></li>
+            <li><a href="mailto:{{EMAIL}}"><span class="ico" aria-hidden="true">@</span><span>{{EMAIL}}</span></a></li>
+            <li><a href="{{TELEGRAM}}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">✈</span><span>Telegram: {{TELEGRAM_HANDLE}}</span></a></li>
+            <li><a href="https://{{САЙТ}}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">↗</span><span>{{САЙТ}}</span></a></li>
           </ul>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ================= FOOTER ================= -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2025</span> · Настройка Яндекс.Директ и веб-аналитика · {{ИМЯ_ИЛИ_СТУДИЯ}}</p>
-      <p>
-        <a href="tel:{{ТЕЛЕФОН_ССЫЛКА}}">{{ТЕЛЕФОН}}</a> ·
-        <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
-      </p>
+      <p>© 2025 · Настройка Яндекс.Директ и веб-аналитика · {{ИМЯ_ИЛИ_СТУДИЯ}}</p>
+      <p><a href="tel:{{ТЕЛЕФОН_ССЫЛКА}}">{{ТЕЛЕФОН}}</a> · <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
     </div>
   </footer>
 
