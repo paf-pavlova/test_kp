@@ -147,7 +147,6 @@
     }
     .examples-tabs span.active { background: var(--brand); color:#fff; border-color: var(--brand); }
     .examples-tabs span::before { content:""; width:8px; height:8px; border-radius:50%; background: var(--sand); }
-    .examples-tabs span.active::before { background: var(--sand); }
 
     .examples-group { margin-bottom: 48px; }
     .examples-group:last-child { margin-bottom: 0; }
@@ -159,40 +158,24 @@
 
     .examples-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
 
-    /* --- Плейсхолдер под скриншот --- */
+    /* --- Карточка скриншота --- */
     .shot {
       position: relative;
       background: var(--surface);
-      border: 2px dashed var(--line);
+      border: 1px solid var(--line);
       border-radius: var(--radius-md);
       aspect-ratio: 4 / 3;
-      display: grid;
-      place-items: center;
-      text-align: center;
-      padding: 24px;
-      transition: border-color .2s ease, background .2s ease;
       overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow .2s ease, transform .2s ease;
     }
-    .shot:hover { border-color: var(--brand); background: var(--brand-soft); }
-    .shot-inner {
-      display: grid; gap: 8px; place-items: center; color: var(--muted);
-    }
-    .shot-icon {
-      width: 46px; height: 46px; border-radius: 14px;
-      background: var(--brand-soft); color: var(--brand);
-      display: grid; place-items: center; font-size: 1.3rem; font-weight: 800;
-    }
-    .shot-title { font-size: 0.9rem; font-weight: 600; color: var(--ink); }
-    .shot-hint { font-size: 0.78rem; color: var(--muted); max-width: 220px; line-height: 1.4; }
-
-    /* Если картинка вставлена — стилизуем её */
+    .shot:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
     .shot img {
       position: absolute; inset: 0;
-      width: 100%; height: 100%; object-fit: cover;
-      border-radius: calc(var(--radius-md) - 2px);
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
     }
-    .shot.has-image { border-style: solid; border-color: var(--line); background: var(--surface); padding: 0; }
-    .shot.has-image .shot-inner { display: none; }
 
     .shot-caption {
       margin-top: 12px; font-size: 0.85rem; color: var(--ink-soft);
@@ -421,45 +404,33 @@
         <div class="section-head">
           <span class="eyebrow">Портфолио</span>
           <h2>Примеры рекламных кампаний</h2>
-          <p>Реальные скриншоты из Яндекс.Директ — поиск и РСЯ. Наведите курсор, чтобы рассмотреть детали.</p>
+          <p>Реальные скриншоты из Яндекс.Директ — поиск и РСЯ.</p>
         </div>
 
-        <!-- Вкладки-подсказки (визуальные, без JS) -->
-        <div class="examples-tabs" aria-hidden="true">
-          <span class="active">Поиск</span>
-          <span>РСЯ</span>
-        </div>
+        <!-- ============================================================
+             ВСТАВЬТЕ СВОИ СКРИНШОТЫ ЗДЕСЬ — замените ТОЛЬКО имя файла
+             в каждом src="..." ниже. Остальное менять не нужно.
+             Файлы кладите в папку img/ рядом с index.html
+             ============================================================ -->
 
         <!-- Группа 1: Поиск -->
         <div class="examples-group">
           <div class="group-title">Поисковые кампании</div>
           <div class="examples-grid">
 
-            <!-- Слот 1 -->
-            <div class="shot has-image">
-              <div class="shot-inner">
-                <div class="shot-icon">＋</div>
-                <div class="shot-title">Скриншот поиска</div>
-                <div class="shot-hint">Вставьте сюда ваш скриншот объявления на поиске Яндекс</div>
-              </div>
+            <!-- Слот 1 (Поиск) -->
+            <div class="shot">
+              <img src="screen_poisk.png" alt="Пример объявления на поиске Яндекс.Директ №1" loading="lazy">
             </div>
 
-            <!-- Слот 2 -->
+            <!-- Слот 2 (Поиск) -->
             <div class="shot">
-              <div class="shot-inner">
-                <div class="shot-icon">＋</div>
-                <div class="shot-title">Скриншот поиска</div>
-                <div class="shot-hint">Вставьте сюда ваш скриншот объявления на поиске Яндекс</div>
-              </div>
+              <img src="img/search-2.png" alt="Пример объявления на поиске Яндекс.Директ №2" loading="lazy">
             </div>
 
-            <!-- Слот 3 -->
+            <!-- Слот 3 (Поиск) -->
             <div class="shot">
-              <div class="shot-inner">
-                <div class="shot-icon">＋</div>
-                <div class="shot-title">Скриншот поиска</div>
-                <div class="shot-hint">Вставьте сюда ваш скриншот объявления на поиске Яндекс</div>
-              </div>
+              <img src="img/search-3.png" alt="Пример объявления на поиске Яндекс.Директ №3" loading="lazy">
             </div>
 
           </div>
@@ -473,31 +444,19 @@
           <div class="group-title">Кампании в РСЯ</div>
           <div class="examples-grid">
 
-            <!-- Слот 4 -->
+            <!-- Слот 4 (РСЯ) -->
             <div class="shot">
-              <div class="shot-inner">
-                <div class="shot-icon">＋</div>
-                <div class="shot-title">Скриншот РСЯ</div>
-                <div class="shot-hint">Вставьте сюда скриншот баннера/текстово-графического объявления в РСЯ</div>
-              </div>
+              <img src="img/rsya-1.png" alt="Пример баннера в РСЯ №1" loading="lazy">
             </div>
 
-            <!-- Слот 5 -->
+            <!-- Слот 5 (РСЯ) -->
             <div class="shot">
-              <div class="shot-inner">
-                <div class="shot-icon">＋</div>
-                <div class="shot-title">Скриншот РСЯ</div>
-                <div class="shot-hint">Вставьте сюда скриншот баннера/текстово-графического объявления в РСЯ</div>
-              </div>
+              <img src="img/rsya-2.png" alt="Пример баннера в РСЯ №2" loading="lazy">
             </div>
 
-            <!-- Слот 6 -->
+            <!-- Слот 6 (РСЯ) -->
             <div class="shot">
-              <div class="shot-inner">
-                <div class="shot-icon">＋</div>
-                <div class="shot-title">Скриншот РСЯ</div>
-                <div class="shot-hint">Вставьте сюда скриншот баннера/текстово-графического объявления в РСЯ</div>
-              </div>
+              <img src="img/rsya-3.png" alt="Пример баннера в РСЯ №3" loading="lazy">
             </div>
 
           </div>
@@ -505,6 +464,10 @@
             <strong>Что показано:</strong> креативы, таргетинг по интересам и ретаргетинг на посетителей сайта.
           </p>
         </div>
+
+        <!-- ============================================================
+             КОНЕЦ БЛОКА СО СКРИНШОТАМИ
+             ============================================================ -->
 
         <p style="text-align:center;margin-top:44px;font-size:0.9rem;color:var(--muted);">
           Хотите увидеть кейсы в вашей нише? <a href="#contacts" style="color:var(--brand);font-weight:600;text-decoration:none;">Напишите</a> — пришлю подборку.
